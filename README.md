@@ -145,7 +145,6 @@ Compile and install
 ## Acknowledgments
 
 * András Retzler, HA7ILM
-* Twitter [@lambdaprog](https://twitter.com/lambdaprog/)
 
 ## License
 
